@@ -53,12 +53,12 @@ public class CourseController {
         return ResponseEntity.created(location).body(saved);
     }
 
-    @PutMapping
+    @PutMapping("/{id}")
     public Course update(@PathVariable("id") Long id , @RequestBody Course input){
         return courseService.update(id, input);
     }
 
-    @DeleteMapping
+    @DeleteMapping("/{id}")
     public ResponseEntity<Void>delete(@PathVariable("id") Long id){
         courseService.delete(id);
         return ResponseEntity.noContent().build();
