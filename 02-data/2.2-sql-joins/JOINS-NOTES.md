@@ -1,4 +1,4 @@
 
 ## Join behavior
 
-Join example pending.
+LEFT JOIN includes courses with zero enrollments.
