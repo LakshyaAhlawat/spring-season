@@ -1,4 +1,4 @@
 
 ## Join behavior
 
-Join example pending.
+INNER JOIN returns matching enrollments.
